@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="76" viewBox="0 0 400 76" role="img" aria-label="ดาวน์โหลด DeskOps สำหรับ Windows 11">
+  <path d="M14 0H400V62L386 76H0V14Z" fill="#54DDF0"/>
+  <path d="M44 20V44M33 34L44 45L55 34M30 54H58" fill="none" stroke="#04131A" stroke-width="4"/>
+  <text x="80" y="36" font-family="'Leelawadee UI','Noto Sans Thai',Thonburi,sans-serif" font-size="23" font-weight="700" fill="#04131A">ดาวน์โหลด DeskOps</text>
+  <text x="80" y="59" font-family="'Leelawadee UI','Noto Sans Thai',Thonburi,sans-serif" font-size="15" fill="#04131A">Windows 11, ราว 83 MB</text>
+</svg>
